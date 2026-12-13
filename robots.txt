@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://under-200kb.vercel.app/sitemap.xml
