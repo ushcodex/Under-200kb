@@ -1,9 +1,9 @@
 # Under 200KB
 
 Compress an image or PDF to a strict file-size limit, and switch between JPG and PDF on the way
-out. An [Ushcodex Technologies](https://ushcodex.tech/) tool.
+out. An [Ushcodex Technologies](https://ushcodex.vercel.app/) tool.
 
-**Live:** https://under200kb.ushcodex.tech/
+**Live:** https://under-200kb.vercel.app/
 
 Everything is client-side. Files are read from disk, drawn on a canvas and encoded in the tab;
 nothing is uploaded, and no file name, content or size is ever sent anywhere.
